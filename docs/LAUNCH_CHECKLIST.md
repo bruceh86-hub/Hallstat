@@ -32,3 +32,7 @@ Nothing unverified is published. Attorney review of Privacy and Terms is still r
 ## Later
 - [ ] HubSpot: route the form's Role field into a contact property (`src/app/api/contact/route.ts`).
 - [ ] Cloudflare Turnstile on forms if spam appears (a honeypot is already in place).
+
+## SEO migration (Dec 2026)
+- [x] Legacy Wix URLs 308-redirected (next.config.ts): /hallstat-foley-system → /technology, /our-team → /about#team, /our-vision → /about, /contact-us → /contact, /blog → /news.
+- [ ] **Restore the article** "The Case Against Latex Foley Catheters: Why Silicone Should Be the New Standard" (by Bruce Huici). Old URL: /post/the-case-against-latex-foley-catheters-why-silicone-should-be-the-new-standard (also a shortened …-should-be-the-new variant). Google: 3,176 impressions, 26 clicks, avg position 9.2, now 404. The text could not be recovered from this build environment (archives blocked). Needs the original text, date and images from the Wix blog (Wix dashboard → Blog → Posts) or a Wayback Machine copy; then publish at /news/… and add redirects from both /post/ URLs.
